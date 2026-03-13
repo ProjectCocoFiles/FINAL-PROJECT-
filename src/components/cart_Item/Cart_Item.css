@@ -1,0 +1,126 @@
+.cart-item {
+  display: grid;
+  grid-template-columns: 80px 1fr auto auto auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 0.75rem;
+}
+
+.cart-item-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.cart-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.cart-item-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  font-family: var(--font-heading);
+}
+
+.cart-item-category {
+  font-size: 0.75rem;
+  color: var(--text-light);
+}
+
+.cart-item-price {
+  font-size: 0.9rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.cart-item-qty {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.cart-item-qty-btn {
+  width: 30px;
+  height: 30px;
+  background: var(--bg-light);
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.cart-item-qty-btn:hover {
+  background: var(--border);
+}
+
+.cart-item-qty-num {
+  min-width: 28px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.cart-item-subtotal {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  min-width: 80px;
+  text-align: right;
+}
+
+.cart-item-remove {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  opacity: 0.6;
+  transition: var(--transition);
+}
+
+.cart-item-remove:hover {
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .cart-item {
+    grid-template-columns: 70px 1fr auto;
+    grid-template-rows: auto auto;
+    gap: 0.5rem 0.75rem;
+  }
+  
+  .cart-item-image {
+    width: 60px;
+    height: 60px;
+    grid-row: span 2;
+  }
+  .cart-item-subtotal {
+    min-width: unset;
+  }
+  .cart-item-remove {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .cart-item-qty {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  
+  .cart-item-qty {
+    display: flex;
+    width: fit-content;
+  }
+}

@@ -1,0 +1,131 @@
+/* src/pages/Register/Register.css */
+.register {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.register__main {
+  flex: 1;
+  background: linear-gradient(135deg, var(--bg-light) 0%, #EDE0D0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+.register__card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.register__avatar {
+  width: 70px;
+  height: 70px;
+  background: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.register__title {
+  font-size: 1.6rem;
+  color: var(--text-dark);
+  text-align: center;
+}
+
+.register__subtitle {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.register__form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.register__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.register__label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.register__input {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  background: var(--bg-cream);
+  transition: var(--transition);
+}
+
+.register__input:focus {
+  border-color: var(--primary);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(123,63,0,0.1);
+}
+
+.register__input--error {
+  border-color: var(--error);
+}
+
+.register__error {
+  font-size: 0.78rem;
+  color: var(--error);
+}
+
+.register__btn {
+  width: 100%;
+  background-color: var(--primary);
+  color: var(--white);
+  border: none;
+  padding: 0.8rem;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-top: 0.5rem;
+}
+.register__btn:hover {
+  background-color: var(--primary-dark);
+}
+
+.register__switch {
+  font-size: 0.875rem;
+  color: var(--text-medium);
+  margin-top: 0.5rem;
+}
+
+.register__link {
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+.register__link:hover {
+  text-decoration: underline;
+}
