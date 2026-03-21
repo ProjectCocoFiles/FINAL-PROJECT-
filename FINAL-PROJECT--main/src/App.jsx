@@ -35,7 +35,7 @@ function App() {
   return (
     <AuthProvider>
       <CartProvider>
-        <BrowserRouter>
+        <BrowserRouter basename="/FINAL-PROJECT-">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/login" element={<Login />} />
